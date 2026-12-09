@@ -891,6 +891,38 @@
 											{ "id": "minecraft:tipped_arrow", "components": { "minecraft:intangible_projectile": {}, "minecraft:potion_contents": { "potion": "minecraft:infested" } } }
 										]
 									]
+								},
+								{
+									"model": { "type": "minecraft:composite", "models": [
+										{ "type": "minecraft:model", "model": "survival_utils:item/crossbow_tipped_arrow_base" },
+										{ "type": "minecraft:model", "model": "survival_utils:item/crossbow_tipped_arrow_tip", "tints": [ { "type": "minecraft:constant", "value": 10415854 } ] }
+									] },
+									"when": [
+										[ { "id": "minecraft:tipped_arrow", "components": { "minecraft:potion_contents": { "potion": "minecraft:freezing" } } } ],
+										[ { "id": "minecraft:tipped_arrow", "components": { "minecraft:intangible_projectile": {}, "minecraft:potion_contents": { "potion": "minecraft:freezing" } } } ],
+										[
+											{ "id": "minecraft:tipped_arrow", "components": { "minecraft:potion_contents": { "potion": "minecraft:freezing" } } },
+											{ "id": "minecraft:tipped_arrow", "components": { "minecraft:intangible_projectile": {}, "minecraft:potion_contents": { "potion": "minecraft:freezing" } } },
+											{ "id": "minecraft:tipped_arrow", "components": { "minecraft:intangible_projectile": {}, "minecraft:potion_contents": { "potion": "minecraft:freezing" } } }
+										],
+										[
+											{ "id": "minecraft:tipped_arrow", "components": { "minecraft:intangible_projectile": {}, "minecraft:potion_contents": { "potion": "minecraft:freezing" } } },
+											{ "id": "minecraft:tipped_arrow", "components": { "minecraft:intangible_projectile": {}, "minecraft:potion_contents": { "potion": "minecraft:freezing" } } },
+											{ "id": "minecraft:tipped_arrow", "components": { "minecraft:intangible_projectile": {}, "minecraft:potion_contents": { "potion": "minecraft:freezing" } } }
+										],
+										[ { "id": "minecraft:tipped_arrow", "components": { "minecraft:potion_contents": { "potion": "minecraft:long_freezing" } } } ],
+										[ { "id": "minecraft:tipped_arrow", "components": { "minecraft:intangible_projectile": {}, "minecraft:potion_contents": { "potion": "minecraft:long_freezing" } } } ],
+										[
+											{ "id": "minecraft:tipped_arrow", "components": { "minecraft:potion_contents": { "potion": "minecraft:long_freezing" } } },
+											{ "id": "minecraft:tipped_arrow", "components": { "minecraft:intangible_projectile": {}, "minecraft:potion_contents": { "potion": "minecraft:long_freezing" } } },
+											{ "id": "minecraft:tipped_arrow", "components": { "minecraft:intangible_projectile": {}, "minecraft:potion_contents": { "potion": "minecraft:long_freezing" } } }
+										],
+										[
+											{ "id": "minecraft:tipped_arrow", "components": { "minecraft:intangible_projectile": {}, "minecraft:potion_contents": { "potion": "minecraft:long_freezing" } } },
+											{ "id": "minecraft:tipped_arrow", "components": { "minecraft:intangible_projectile": {}, "minecraft:potion_contents": { "potion": "minecraft:long_freezing" } } },
+											{ "id": "minecraft:tipped_arrow", "components": { "minecraft:intangible_projectile": {}, "minecraft:potion_contents": { "potion": "minecraft:long_freezing" } } }
+										]
+									]
 								}
 							],
 							"fallback": {
